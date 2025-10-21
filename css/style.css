@@ -1,0 +1,22 @@
+body {
+    background-color:#F7EDED;
+   
+}
+ 
+.abc {
+    color: rgb(21, 0, 255);
+}
+.def {
+    color: rgb(165, 42, 42);
+}
+.ghi {
+    color: darkgreen;
+}
+ 
+div {
+   border-width: 4px;
+   border-style: solid;
+   border-color: cyan;
+   color: brown; 
+   background-color: khaki;
+}
